@@ -1,6 +1,6 @@
 /* بنك أسئلة — Service Worker: بيخلي الصفحات تفتح بدون إنترنت
    لو غيّرت أي ملف في الموقع، غيّر رقم CACHE_VERSION عشان الطلاب ياخدوا النسخة الجديدة لوحدهم. */
-const CACHE_VERSION = 'v1';
+const CACHE_VERSION = 'v2';
 const CACHE_NAME = 'question-bank-' + CACHE_VERSION;
 
 const PAGES = [
