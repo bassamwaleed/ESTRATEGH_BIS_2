@@ -1162,6 +1162,7 @@ const tfQuestions = [
 
         function loadQuestion() {
             if (currentQuestion >= questions.length) return showFinalResult();
+            document.querySelectorAll('.q-explain').forEach(el => el.remove());
 
             updateQuestionDisplay();
             document.getElementById('q-curr').innerText = currentQuestion + 1;
